@@ -1,0 +1,9 @@
+{
+  "name": "earnbot",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "grammy": "^1.30.0",
+    "@neondatabase/serverless": "^0.10.0"
+  }
+}
